@@ -1,0 +1,23 @@
+{
+  "name": "your-project",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "pnpm -C apps/api start:dev",
+    "build": "pnpm -C apps/api build",
+    "migrate:run": "pnpm -C apps/api migration:run",
+    "migrate:revert": "pnpm -C apps/api migration:revert",
+    "docker:up": "docker compose -f docker/compose.yml up -d --build",
+    "docker:down": "docker compose -f docker/compose.yml down -v"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.0.0",
+    "@types/node": "^20.11.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "prettier": "^3.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}

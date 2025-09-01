@@ -1,0 +1,10 @@
+key,language,value,isApproved
+home.title,en,Welcome,true
+home.title,ru,Добро пожаловать,true
+home.title,uz,Xush kelibsiz,false
+about.description,en,This is our company,false
+about.description,ru,Это наша компания,true
+about.description,uz,Bu bizning kompaniyamiz,true
+contact.phone,en,Call us: +1 234 567 890,true
+contact.phone,ru,Позвоните нам: +7 123 456 78 90,true
+contact.phone,uz,Bizga qo‘ng‘iroq qiling: +998 90 123 45 67,true

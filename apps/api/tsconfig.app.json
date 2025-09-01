@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "declaration": false,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "strict": true,
+    "module": "commonjs",
+    "target": "ES2022",
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"]
+}

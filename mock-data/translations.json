@@ -1,0 +1,26 @@
+[
+  {
+    "key": "home.title",
+    "translations": [
+      { "language": "en", "value": "Welcome", "isApproved": true },
+      { "language": "ru", "value": "Добро пожаловать", "isApproved": true },
+      { "language": "uz", "value": "Xush kelibsiz", "isApproved": false }
+    ]
+  },
+  {
+    "key": "about.description",
+    "translations": [
+      { "language": "en", "value": "This is our company", "isApproved": false },
+      { "language": "ru", "value": "Это наша компания", "isApproved": true },
+      { "language": "uz", "value": "Bu bizning kompaniyamiz", "isApproved": true }
+    ]
+  },
+  {
+    "key": "contact.phone",
+    "translations": [
+      { "language": "en", "value": "Call us: +1 234 567 890", "isApproved": true },
+      { "language": "ru", "value": "Позвоните нам: +7 123 456 78 90", "isApproved": true },
+      { "language": "uz", "value": "Bizga qo‘ng‘iroq qiling: +998 90 123 45 67", "isApproved": true }
+    ]
+  }
+]
